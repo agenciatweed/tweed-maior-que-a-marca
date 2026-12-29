@@ -10,10 +10,10 @@ status: rascunho 1
 
 | Lente | Perguntas | Nossas respostas |
 |---|---|---|
-| **Oferta** | O que só nós entregamos? Em que somos especialistas? O que garantimos? | |
-| **Processo** | O que fazemos que os outros pulam? O que nos recusamos a fazer? | |
-| **Relação** | Quem atende? O que acontece quando dá errado? O que o cliente agradece? | |
-| **Percepção** | Pelo que somos conhecidos? Que histórias contam sobre nós? | |
+| **Oferta** | O que só nós entregamos, ou entregamos junto? Em que tipo de cliente ou de problema somos melhores do que em todos os outros? Que risco nós assumimos e o concorrente deixa com o cliente? Que trabalho recusamos por não ser o nosso? | |
+| **Processo** | Que etapa nós fazemos e os outros pulam? Que regra da casa nasceu de um erro que não queremos repetir? O que nos recusamos a fazer, mesmo quando o cliente pede pressa? Por que as nossas entregas dão menos problema depois? | |
+| **Relação** | Quem atende o cliente depois que o contrato é assinado? Pelo que os clientes agradecem, com as palavras deles? O que fizemos na última vez em que erramos? Por que os nossos clientes mais antigos ficaram? | |
+| **Percepção** | Pelo que somos conhecidos por quem nunca comprou de nós? Que história os clientes contam quando nos indicam? Se tirassem o nosso nome do material, alguém saberia que é nosso? A imagem que passamos está à altura do trabalho que entregamos? | |
 
 **Passo 2. Teste.** Dê nota de 0 a 2 para cada candidata.
 
