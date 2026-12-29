@@ -1,0 +1,14 @@
+# Uso interno: nunca versionar
+_interno/
+estrutura_conteudo_branding_tweed.md
+
+# Segredos e temporários
+.env
+.env.*
+*.key
+*.pem
+node_modules/
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
