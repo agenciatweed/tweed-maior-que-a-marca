@@ -1,7 +1,7 @@
 ---
 titulo: "Checklist de proteção da marca"
 capitulo: 11
-status: rascunho 1 (NÃO PUBLICAR sem revisão de advogado)
+status: rascunho 1 (revisão jurídica: Felipe)
 ---
 
 # Checklist de proteção da marca
@@ -24,7 +24,7 @@ status: rascunho 1 (NÃO PUBLICAR sem revisão de advogado)
 **Criação**
 - [ ] Existe contrato com quem criou a identidade
 - [ ] O contrato transfere os direitos por escrito
-- [ ] Tenho os arquivos originais, inclusive os vetoriais
+- [ ] Tenho os arquivos da identidade previstos no contrato, inclusive o logotipo em vetor
 - [ ] Sei quais fontes, fotos e ilustrações são de terceiros e que licença têm
 - [ ] Sei se houve uso de inteligência artificial e em que parte
 

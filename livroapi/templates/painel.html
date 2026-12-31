@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block corpo %}
+<header><div class="wrap"><strong>Maior que a marca</strong>
+<form method="post" action="{{ url_for('sair') }}"><input type="hidden" name="csrf" value="{{ session.csrf }}"><button class="liso" type="submit">Sair</button></form></div></header>
+<main class="wrap">
+{% if aviso %}<p class="aviso" role="status">{{ aviso }}</p>{% endif %}
+<div class="topo"><div><h1>{{ numeros.total }} {{ 'leitor' if numeros.total == 1 else 'leitores' }}</h1>
+<p>{{ numeros.semana }} nos últimos 7 dias. {{ numeros.contato }} {{ 'aceita' if numeros.contato == 1 else 'aceitam' }} contato.</p></div>
+{% if downloads %}<div class="downloads"><h2>PDFs baixados com e-mail</h2><ul>{% for d in downloads %}<li>Capítulo {{ d.capitulo }} <strong>{{ d.n }}</strong></li>{% endfor %}</ul></div>{% endif %}
+</div>
+<form class="filtro" method="get" action="{{ url_for('painel') }}">
+<div><label for="busca">Buscar e-mail</label><input id="busca" name="busca" type="search" value="{{ busca }}"></div>
+<div><label for="capitulo">Baixou o PDF do</label><select id="capitulo" name="capitulo"><option value="">Qualquer capítulo</option>{% for n in range(1, 13) %}<option value="{{ n }}"{% if n == cap %} selected{% endif %}>Capítulo {{ n }}</option>{% endfor %}</select></div>
+<button class="btn vazado" type="submit">Filtrar</button>
+{% if busca or cap %}<a class="liso" href="{{ url_for('painel') }}">Limpar</a>{% endif %}
+{% if achados %}<a class="btn" href="{{ url_for('planilha', busca=busca or None, capitulo=cap or None) }}">Baixar planilha</a>{% endif %}
+</form>
+{% if pessoas %}
+{% if busca or cap %}<p class="achados">{{ achados }} {{ 'e-mail encontrado' if achados == 1 else 'e-mails encontrados' }}. A planilha sai com o mesmo filtro.</p>{% endif %}
+<table><thead><tr><th scope="col">E-mail</th><th scope="col">Cadastro</th><th scope="col">Aceita contato</th><th scope="col">Veio pela capa</th><th scope="col">Capítulos baixados</th><th scope="col"><span class="escondido">Excluir</span></th></tr></thead><tbody>
+{% for p in pessoas %}<tr><td>{{ p.email }}</td><td data-r="Cadastro">{{ p.criado_em|brasilia }}</td><td data-r="Aceita contato">{% if p.contato_em %}<strong>Sim</strong>, {{ p.contato_em|brasilia('%d/%m/%Y') }}{% else %}Não{% endif %}</td><td data-r="Veio pela capa">{{ 'Sim' if p.capa else 'Não' }}</td><td data-r="Capítulos baixados">{{ p.capitulos or 'Nenhum' }}</td>
+<td><details><summary aria-label="Excluir {{ p.email }}">Excluir</summary><form method="post" action="{{ url_for('excluir', pessoa=p.id) }}"><input type="hidden" name="csrf" value="{{ session.csrf }}"><input type="hidden" name="busca" value="{{ busca }}"><input type="hidden" name="capitulo" value="{{ cap or '' }}"><button type="submit">Excluir de vez</button></form></details></td></tr>
+{% endfor %}</tbody></table>
+{% if paginas > 1 %}<nav aria-label="Páginas">{% if pagina > 1 %}<a class="liso" href="{{ url_for('painel', busca=busca or None, capitulo=cap or None, pagina=pagina - 1) }}">Mais recentes</a>{% endif %}<span>Página {{ pagina }} de {{ paginas }}</span>{% if pagina < paginas %}<a class="liso" href="{{ url_for('painel', busca=busca or None, capitulo=cap or None, pagina=pagina + 1) }}">Mais antigos</a>{% endif %}</nav>{% endif %}
+{% elif busca or cap %}<p class="vazio">Nenhum e-mail com esse filtro.</p>
+{% else %}<p class="vazio">Nenhum e-mail ainda. Os cadastros do livro aparecem aqui assim que alguém preencher o formulário.</p>{% endif %}
+</main>
+{% endblock %}

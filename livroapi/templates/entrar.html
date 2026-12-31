@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block titulo %}Entrar{% endblock %}
+{% block corpo %}
+<main class="entrar">
+<h1>Leitores de <span>Maior que a marca</span></h1>
+{% if erro %}<p class="erro" role="alert">{{ erro }}</p>{% endif %}
+{% if not sem_formulario %}
+<form method="post" action="{{ url_for('entrar') }}">
+<input type="hidden" name="csrf" value="{{ session.get('csrf', '') }}">
+<input class="escondido" type="text" name="username" value="tweed" autocomplete="username" tabindex="-1" aria-hidden="true" readonly>
+<label for="senha">Senha</label>
+<input id="senha" name="senha" type="password" autocomplete="current-password" required autofocus>
+<button class="btn" type="submit">Entrar</button>
+</form>
+{% endif %}
+</main>
+{% endblock %}

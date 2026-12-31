@@ -21,7 +21,7 @@ status: rascunho 1
 4. O que costuma ficar fora do escopo e surpreende os clientes?
 5. Quando vocês diriam que não somos o cliente certo?
 6. Como vamos medir se está funcionando?
-7. Ao final, o que fica conosco: arquivos, contas, direitos?
+7. Ao final, o que recebemos: só as artes-finais, ou também os arquivos editáveis? E de quem são as contas e os direitos?
 8. Posso falar com dois clientes atuais?
 
 *Preste atenção à quinta. Quem trabalha bem sabe para quem não trabalha.*
@@ -37,7 +37,7 @@ status: rascunho 1
 | Prazo | | | |
 | Quem executa | | | |
 | Custos à parte | | | |
-| Arquivos, contas e direitos | | | |
+| Entrega final (artes-finais ou editáveis), contas e direitos | | | |
 | Condições de saída | | | |
 | Valor total no primeiro ano | | | |
 
@@ -48,7 +48,7 @@ status: rascunho 1
 - [ ] O que está fora aparece por escrito
 - [ ] Domínio, site, redes e contas de anúncio ficam no nome da nossa empresa
 - [ ] A transferência dos direitos sobre a criação está no contrato
-- [ ] Sabemos como encerrar
+- [ ] Sabemos como encerrar e o que recebemos na saída: artes-finais, e arquivos editáveis se estiverem combinados
 - [ ] Falamos com pelo menos um cliente atual
 
 ## 5. Nos primeiros noventa dias

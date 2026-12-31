@@ -8,7 +8,7 @@ descricao_google: "Qualidade e bom atendimento não são diferenciais. Veja as q
 ferramenta: ferramentas/05-quatro-lentes.md
 links: [4, 7, 12]
 blog_relacionado: [marca-codigos-visuais-setor, proposta-comercial-comparavel-criterios]
-status: rascunho 1
+status: rascunho 2
 ---
 
 # O que seu concorrente não consegue copiar
@@ -42,6 +42,7 @@ Elas estão em ordem. Em geral, a primeira é a que o concorrente copia mais dep
 *Exemplos: uma oficina que só trabalha com câmbio automático. Uma marcenaria que projeta e monta com a mesma equipe. Uma empresa de reformas que cobra preço fechado, sem aditivo. Uma assistência técnica que não cobra a visita quando não resolve o problema.*
 
 **Perguntas que ajudam.**
+
 - O que só nós entregamos, ou entregamos junto?
 - Em que tipo de cliente ou de problema somos melhores do que em todos os outros?
 - Que risco nós assumimos e o concorrente deixa com o cliente?
@@ -62,6 +63,7 @@ Elas estão em ordem. Em geral, a primeira é a que o concorrente copia mais dep
 *Exemplos: uma construtora que só começa a obra com todas as compras fechadas. Uma contabilidade que fecha o mês até o dia cinco e manda um resumo de uma página. Uma transportadora que fotografa a carga na coleta e na entrega.*
 
 **Perguntas que ajudam.**
+
 - Que etapa nós fazemos e os outros pulam?
 - Que regra da casa nasceu de um erro que não queremos repetir?
 - O que nos recusamos a fazer, mesmo quando o cliente pede pressa?
@@ -82,6 +84,7 @@ Elas estão em ordem. Em geral, a primeira é a que o concorrente copia mais dep
 *Exemplos: um escritório em que o sócio que vende é o mesmo que atende. Uma clínica veterinária que liga no dia seguinte à cirurgia para saber do animal. Uma corretora de seguros que acompanha o cliente no sinistro, em vez de passar o telefone da seguradora.*
 
 **Perguntas que ajudam.**
+
 - Quem atende o cliente depois que o contrato é assinado?
 - Pelo que os clientes agradecem, com as palavras deles?
 - O que fizemos na última vez em que erramos?
@@ -102,6 +105,7 @@ Elas estão em ordem. Em geral, a primeira é a que o concorrente copia mais dep
 *Exemplos: a padaria que virou ponto de encontro do bairro. A imobiliária conhecida por avisar o dono quando o imóvel está caro demais. O mecânico do capítulo 1, de quem dizem que "é careiro, mas não inventa defeito".*
 
 **Perguntas que ajudam.**
+
 - Pelo que somos conhecidos por quem nunca comprou de nós?
 - Que história os clientes contam quando nos indicam?
 - Se tirassem o nosso nome do material, alguém saberia que é nosso?
@@ -164,5 +168,13 @@ Pegue os cinco últimos trabalhos que deram certo e escreva, para cada um, o que
 Depois, anote ao lado de cada resposta a lente a que ela pertence. Se todas caírem na mesma, troque de lente e procure de novo.
 
 **Para levar:** o [exercício das quatro lentes](ferramentas/05-quatro-lentes.md), para preencher com a sua equipe.
+
+## Onde a Tweed entra
+
+O exercício das lentes rende mais com alguém de fora na sala. A diferença de uma empresa costuma estar no que a equipe considera normal, e é por ser normal que ninguém de dentro repara. Quem chega de fora estranha, pergunta e anota.
+
+Depois de encontrada, a diferença precisa aparecer no site, na proposta, no atendimento e em cada material, sempre do mesmo jeito. Essa é a parte mais longa. No método da Tweed, a diferença é definida na etapa de posicionamento, com as provas que a sustentam, e orienta tudo o que é criado depois.
+
+Se a sua empresa tem uma diferença que o mercado ainda não percebe, [fale com a Tweed](https://www.agenciatweed.com.br/#contato).
 
 **Próximo capítulo:** [O que a marca defende e como ela fala](06-personalidade.md)

@@ -12,3 +12,15 @@ node_modules/
 Thumbs.db
 *.bak
 *.tmp
+
+# Contexto de trabalho e segredos do backend: o repositório é público
+handoff.md
+CLAUDE.md
+.claude/
+livroapi/config.ini
+venv/
+__pycache__/
+
+# Páginas geradas por construcao/gerar.py
+site/
+site-publicar/

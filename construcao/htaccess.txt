@@ -1,0 +1,19 @@
+# Maior que a marca: regras só desta pasta. Mantido pelo projeto do livro.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# https e www, com a mesma condição que a raiz do site usa
+RewriteCond %{HTTP_HOST} !^www\.agenciatweed\.com\.br$ [NC,OR]
+RewriteCond %{HTTPS} !=on
+RewriteRule ^(.*)$ https://www.agenciatweed.com.br/maior-que-a-marca/$1 [R=301,L,NE]
+# index.html pedido de fora vira o endereço da pasta
+RewriteCond %{THE_REQUEST} \s/+maior-que-a-marca/(?:[^?\s]*/)?index\.html(?:[?\s]) [NC]
+RewriteRule ^(.*/)?index\.html$ https://www.agenciatweed.com.br/maior-que-a-marca/$1 [R=301,L,NE]
+</IfModule>
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+</IfModule>
+<IfModule mod_headers.c>
+<FilesMatch "\.woff2$">
+Header set Cache-Control "public, max-age=604800"
+</FilesMatch>
+</IfModule>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<title>Autodiagnóstico de marca · Maior que a marca</title>
+<style>/*CSS*/</style>
+</head>
+<body data-api="">
+<a class="pular" href="#perguntas">Pular para as perguntas</a>
+<header class="topo"><div class="wrap"><span class="logo" role="img" aria-label="Tweed"><!--LOGO--></span><span class="livro">Maior que a marca</span></div></header>
+<main>
+<section class="abertura wrap">
+<p class="eyebrow">Ferramenta do capítulo 2</p>
+<h1>Sua marca está <em>à altura</em> da sua empresa?</h1>
+<p class="lead">Doze afirmações e poucos minutos. Responda pensando em como as coisas são hoje, e não em como você gostaria que fossem.</p>
+</section>
+<form id="perguntas" class="wrap" novalidate>
+<div class="progresso"><span>Respondidas: <strong id="contagem">0 de 12</strong></span><div class="trilho" aria-hidden="true"><div id="barra"></div></div></div>
+<div id="grupos"></div>
+<div class="enviar"><button class="btn" type="submit">Ver meu resultado</button><p id="aviso" role="alert"></p></div>
+<p class="nota">As respostas ficam só no seu aparelho.</p>
+</form>
+<section id="resultado" class="wrap" aria-labelledby="titulo-resultado" hidden>
+<p class="eyebrow" id="titulo-resultado" tabindex="-1">Seu resultado</p>
+<div class="grade">
+<div class="placar"><p class="total"><strong id="pontos"></strong> de 24 pontos</p><ul id="dimensoes"></ul></div>
+<div id="blocos"></div>
+</div>
+<form id="pdf" class="chamada" novalidate>
+<div><h2 id="ch-titulo"></h2><p id="ch-texto"></p></div>
+<div class="acao">
+<label for="email">Seu e-mail <span>(opcional)</span></label>
+<input id="email" type="email" autocomplete="email" placeholder="voce@empresa.com.br" aria-describedby="email-nota">
+<p id="email-nota" class="nota">Se deixar o e-mail, você aceita receber novidades do livro e da Tweed. O PDF é seu de qualquer forma.</p>
+<button class="btn" id="baixar" type="submit"></button>
+<p id="estado" role="status"></p>
+</div>
+</form>
+</section>
+</main>
+<footer class="wrap">Protótipo de uso interno. O e-mail ainda não é enviado nem guardado.</footer>
+<script>/*DADOS*/</script>
+<script>/*VENDOR*/</script>
+<script>/*MONTAR*/</script>
+<script>/*APP*/</script>
+</body>
+</html>
